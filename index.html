@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Sistematización Unidad II | Educación, Ciencia y Arte | UNESR</title>
+    <!-- Bootstrap 5 + Icons + Fonts -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f7fc;
+            color: #1e2a3e;
+            scroll-behavior: smooth;
+        }
+
+        /* estilo académico-ejecutivo: líneas limpias, sobrio pero con acentos */
+        .bg-unesr {
+            background: linear-gradient(135deg, #0b2b3b 0%, #123e4e 100%);
+        }
+
+        .header-academic {
+            border-bottom: 4px solid #c49a6c;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+        }
+
+        .accent-gold {
+            color: #c49a6c;
+        }
+
+        .border-gold {
+            border-left: 4px solid #c49a6c;
+        }
+
+        .card-hover {
+            transition: all 0.2s ease-in-out;
+            border: none;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 28px rgba(0,0,0,0.08);
+        }
+
+        .section-title {
+            font-weight: 700;
+            font-size: 1.65rem;
+            letter-spacing: -0.3px;
+            position: relative;
+            display: inline-block;
+            margin-bottom: 1.8rem;
+        }
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: #c49a6c;
+            border-radius: 3px;
+        }
+
+        .badge-epistemic {
+            background-color: #e9ecef;
+            color: #1e4663;
+            font-weight: 500;
+            padding: 6px 14px;
+            border-radius: 40px;
+            font-size: 0.8rem;
+        }
+
+        .quote-block {
+            background-color: #f0f4f8;
+            border-left: 5px solid #c49a6c;
+            padding: 1.2rem 1.8rem;
+            font-style: normal;
+            border-radius: 16px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: #2c3e4e;
+        }
+
+        footer {
+            background-color: #0a2a36;
+            color: #cddde9;
+            font-size: 0.85rem;
+        }
+        .tension-badge {
+            background: #fff2e6;
+            color: #b45f2b;
+            border-radius: 30px;
+            padding: 4px 12px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+        .list-highlight li {
+            margin-bottom: 0.7rem;
+        }
+
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 1.4rem;
+            }
+            .container {
+                padding-left: 1.2rem;
+                padding-right: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Barra superior institucional -->
+    <div class="bg-unesr text-white py-2 d-none d-md-block">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <small><i class="fas fa-university me-2"></i> Universidad Nacional Experimental Simón Rodríguez (UNESR) – Núcleo Académico</small>
+                <small><i class="far fa-calendar-alt me-1"></i> Doctorado en Ciencias de la Educación | Unidad II</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- Encabezado principal -->
+    <header class="header-academic py-4">
+        <div class="container">
+            <div class="row align-items-center g-3">
+                <div class="col-md-8">
+                    <h1 class="display-6 fw-bold" style="color: #0b2b3b;">Sistematización de Experiencias <br> <span class="accent-gold">Unidad II:</span> Epistemologías Educativas, Teoría Crítica y Pos-crítica</h1>
+                    <p class="lead mt-2 fs-6 text-secondary">Giro Decolonial · Hermenéutica Educativa · Crisis civilizatoria y comunidades de vida</p>
+                    <div class="mt-2 d-flex flex-wrap gap-2">
+                        <span class="badge-epistemic"><i class="fas fa-leaf me-1"></i> Epistemologías territoriales</span>
+                        <span class="badge-epistemic"><i class="fas fa-globe-americas me-1"></i> Pensamiento latinoamericano</span>
+                        <span class="badge-epistemic"><i class="fas fa-brain me-1"></i> Lingüicidio / Epistemicidio</span>
+                    </div>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <div class="bg-light p-3 rounded-3 shadow-sm">
+                        <p class="mb-0 fw-semibold"><i class="fas fa-user-graduate me-2 accent-gold"></i>Doctoranda: <strong>Carolina Vegas</strong></p>
+                        <p class="mb-0 small"><i class="far fa-id-card me-1"></i> C.I. 12.955.388</p>
+                        <p class="mb-0 small mt-1"><i class="fas fa-chalkboard-user me-1"></i> Facilitadora: <strong>Dra. Luisa Sequera</strong></p>
+                        <p class="mb-0 small"><i class="fas fa-book-open me-1"></i> Educación, Ciencia y Arte</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container py-5">
+        <!-- Instrucciones y próxima reunión (destacado) -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <div class="alert alert-secondary bg-white border-0 shadow-sm rounded-4 p-4 d-flex flex-wrap justify-content-between align-items-center">
+                    <div>
+                        <i class="fas fa-clipboard-list fa-fw fs-4 me-2 accent-gold"></i>
+                        <strong class="me-3">✓ Instrucciones docentes:</strong> Sistematizar Unidad II • Redactar ensayo crítico • Reflexión tesis doctoral<br>
+                        <span class="text-muted small"><i class="far fa-clock me-1"></i> Próximo encuentro presencial: <span class="fw-semibold">jueves 7 de mayo</span></span>
+                    </div>
+                    <div class="mt-2 mt-sm-0">
+                        <span class="badge bg-dark bg-opacity-10 text-dark p-2"><i class="fas fa-calendar-week"></i> Cierre presencial: reflexión colectiva</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Reconstrucción de lo vivido y discusión principal -->
+        <div class="row g-5 mb-5">
+            <div class="col-lg-7">
+                <div class="card card-hover h-100 p-4 bg-white rounded-4">
+                    <h2 class="section-title fs-3"><i class="fas fa-comments accent-gold me-2"></i> Reconstrucción de lo vivido</h2>
+                    <p class="mb-3">La clase presencial fue un espacio de cierre de la Unidad II, pero también un momento de profunda reflexión colectiva. La profesora abrió el diálogo retomando la crisis civilizatoria y la necesidad de epistemologías que permitan imaginar otros mundos posibles. A partir de allí, se generó una conversación rica, donde cada estudiante vinculó el contenido de dicha unidad con su tesis doctoral. Se habló de comunidades de vida, del antropocentrismo, de la destrucción planetaria, de la importancia de los pensadores latinoamericanos y de la urgencia de construir epistemologías educativas que respondan a los problemas reales del país y del continente.</p>
+                    
+                    <h3 class="fw-semibold fs-5 mt-3"><i class="fas fa-microphone-alt accent-gold me-1"></i> ¿Qué se discutió?</h3>
+                    <div class="row row-cols-1 row-cols-sm-2 g-2 mt-1">
+                        <div class="col"><i class="fas fa-check-circle text-success me-2"></i> Superación del modelo antropocéntrico</div>
+                        <div class="col"><i class="fas fa-check-circle text-success me-2"></i> Múltiples comunidades de vida (fauna, agua, etéreas)</div>
+                        <div class="col"><i class="fas fa-check-circle text-success me-2"></i> Epistemologías ancestrales: Andinas, Amazónicas, Llaneras</div>
+                        <div class="col"><i class="fas fa-check-circle text-success me-2"></i> Propuesta del Sexto Sol (Grosfoguel)</div>
+                        <div class="col"><i class="fas fa-check-circle text-success me-2"></i> Lingüicidio como violencia epistémica</div>
+                        <div class="col"><i class="fas fa-check-circle text-success me-2"></i> Vínculo tesis doctoral - Unidad II</div>
+                        <div class="col"><i class="fas fa-check-circle text-success me-2"></i> Tensión IA: oportunidad vs. amenaza</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="card card-hover h-100 p-4 bg-white rounded-4">
+                    <h2 class="section-title fs-3"><i class="fas fa-lightbulb accent-gold me-2"></i> Aportes centrales de la profesora</h2>
+                    <ul class="list-unstyled list-highlight">
+                        <li><i class="fas fa-feather-alt accent-gold me-2"></i> <strong>Lingüicidio:</strong> muerte de lenguas y cosmovisiones.</li>
+                        <li><i class="fas fa-seedling accent-gold me-2"></i> El doctorado debe revertir males civilizatorios.</li>
+                        <li><i class="fas fa-water accent-gold me-2"></i> Epistemologías Llaneras y Amazónicas (riqueza territorial).</li>
+                        <li><i class="fas fa-chart-line accent-gold me-2"></i> Epistemologías educativas deben resolver <strong>problemas reales</strong>.</li>
+                        <li><i class="fas fa-sun accent-gold me-2"></i> Grosfoguel: “Sexto Sol” como horizonte civilizatorio.</li>
+                        <li><i class="fas fa-book accent-gold me-2"></i> Incorporar a <strong>Simón Rodríguez</strong> al pensamiento latinoamericano.</li>
+                        <li><i class="fas fa-hand-holding-heart accent-gold me-2"></i> Ninguna comunidad de vida debe subordinarse a la humana.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tensiones emergentes -->
+        <div class="card bg-white rounded-4 p-4 shadow-sm mb-5">
+            <h2 class="section-title"><i class="fas fa-balance-scale accent-gold me-2"></i> Tensiones emergentes</h2>
+            <div class="row g-3 mt-2">
+                <div class="col-md-4"><div class="border-start border-3 border-gold ps-3 py-1"><span class="tension-badge"><i class="fas fa-landmark me-1"></i> Tensión 1</span><p class="mt-2 mb-0 fw-medium">Epistemologías ancestrales vs. modelo educativo occidental (fragmentado/tecnocrático).</p></div></div>
+                <div class="col-md-4"><div class="border-start border-3 border-gold ps-3 py-1"><span class="tension-badge"><i class="fas fa-chalkboard-user me-1"></i> Tensión 2</span><p class="mt-2 mb-0 fw-medium">Discurso decolonial ↔ Práctica docente eurocentrada (universidades/escuelas).</p></div></div>
+                <div class="col-md-4"><div class="border-start border-3 border-gold ps-3 py-1"><span class="tension-badge"><i class="fas fa-globe me-1"></i> Tensión 3</span><p class="mt-2 mb-0 fw-medium">Antropocentrismo vs. reconocimiento de otras comunidades de vida.</p></div></div>
+                <div class="col-md-4"><div class="border-start border-3 border-gold ps-3 py-1"><span class="tension-badge"><i class="fas fa-robot me-1"></i> Tensión 4</span><p class="mt-2 mb-0 fw-medium">Uso de IA: amenaza vs. herramienta en formación investigativa.</p></div></div>
+                <div class="col-md-4"><div class="border-start border-3 border-gold ps-3 py-1"><span class="tension-badge"><i class="fas fa-language me-1"></i> Tensión 5</span><p class="mt-2 mb-0 fw-medium">Preservación lenguas originarias frente al lingüicidio.</p></div></div>
+                <div class="col-md-4"><div class="border-start border-3 border-gold ps-3 py-1"><span class="tension-badge"><i class="fas fa-pagelines me-1"></i> Tensión 6</span><p class="mt-2 mb-0 fw-medium">Epistemicidio (Boaventura) ↔ necesidad de ecología de saberes.</p></div></div>
+            </div>
+        </div>
+
+        <!-- Aportes de compañeras y lectura situada -->
+        <div class="row g-4 mb-5">
+            <div class="col-md-6">
+                <div class="card card-hover h-100 p-4">
+                    <h3 class="h5 fw-bold"><i class="fas fa-users accent-gold me-2"></i> Aportes de compañeras</h3>
+                    <ul class="list-unstyled mt-2">
+                        <li class="mb-3"><i class="fas fa-user-circle text-secondary me-2"></i> <strong>Flor Campos:</strong> tensión epistemológica por uso de IA; solución no es prohibir sino comprender como herramienta.</li>
+                        <li class="mb-3"><i class="fas fa-user-circle text-secondary me-2"></i> <strong>Mayira Tinoco:</strong> importancia de pensadores latinoamericanos: José Gregorio Hernández, Cecilio Acosta, Enrique Dussel, Simón Rodríguez.</li>
+                        <li class="mb-3"><i class="fas fa-user-circle text-secondary me-2"></i> <strong>Roxana Madrid:</strong> vinculación con su tesis sobre tensiones epistemológicas en educación básica (ciencias duras: reproducción del conocimiento).</li>
+                        <li class="mb-3"><i class="fas fa-user-circle text-secondary me-2"></i> <strong>Jetzireth Vegas:</strong> epistemicidio (Boaventura); tensiones en currículo UCS: filosofía institucional vs. prácticas eurocentradas.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card card-hover h-100 p-4 bg-light border-0">
+                    <h3 class="h5 fw-bold"><i class="fas fa-pen-fancy accent-gold me-2"></i> Mi interpretación (lectura situada)</h3>
+                    <div class="quote-block">
+                        <i class="fas fa-quote-left me-2 accent-gold opacity-75"></i> Interpreté que la unidad II no es un contenido académico aislado, sino un llamado político y ético. Comprendí que las epistemologías educativas no son teorías abstractas, sino herramientas para transformar la vida, el territorio y las relaciones entre comunidades de vida. Sentí que mi tesis doctoral se inscribe directamente en estas tensiones, porque trabajo desde la práctica comunitaria y desde la crítica al currículo institucional.
+                    </div>
+                    <div class="mt-3">
+                        <span class="badge bg-white text-dark border p-2"><i class="fas fa-graduation-cap accent-gold"></i> Tesis doctoral en diálogo directo con la Unidad II</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Aprendizajes + preguntas abiertas -->
+        <div class="row g-4 mb-5">
+            <div class="col-md-7">
+                <div class="card bg-white rounded-4 p-4 h-100">
+                    <h2 class="section-title"><i class="fas fa-chalkboard-user accent-gold me-2"></i> ¿Qué aprendí?</h2>
+                    <div class="row">
+                        <div class="col-sm-6">
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Epistemologías educativas → problemas reales.</li>
+                                <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Múltiples comunidades de vida (respeto radical).</li>
+                                <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Antropocentrismo = raíz de crisis civilizatoria.</li>
+                                <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Lingüicidio y epistemicidio, violencias estructurales.</li>
+                            </ul>
+                        </div>
+                        <div class="col-sm-6">
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> IA como campo de tensión, no como enemiga.</li>
+                                <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Mi tesis doctoral dialoga directamente con esta unidad.</li>
+                                <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> Necesidad de revertir males del capitalismo antropocéntrico.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-5">
+                <div class="card bg-white rounded-4 p-4 h-100">
+                    <h2 class="section-title"><i class="fas fa-question-circle accent-gold me-2"></i> Preguntas abiertas</h2>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-question accent-gold me-2"></i> ¿Cómo construir epistemologías educativas sin reproducir el antropocentrismo?</li>
+                        <li class="mb-2"><i class="fas fa-question accent-gold me-2"></i> ¿Cómo integrar comunidades de vida no humanas en el currículo?</li>
+                        <li class="mb-2"><i class="fas fa-question accent-gold me-2"></i> ¿Cómo formar docentes que no reproduzcan el eurocentrismo?</li>
+                        <li class="mb-2"><i class="fas fa-question accent-gold me-2"></i> ¿Cómo disminuir tensión docente-estudiante frente a la IA?</li>
+                        <li class="mb-2"><i class="fas fa-question accent-gold me-2"></i> ¿Cómo evitar el lingüicidio y epistemicidio en prácticas educativas?</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Reflexión final: tesis doctoral y cierre ético -->
+        <div class="card border-0 shadow-lg rounded-4 overflow-hidden mb-5">
+            <div class="bg-unesr text-white px-4 py-3">
+                <h3 class="h4 fw-semibold mb-0"><i class="fas fa-file-alt me-2"></i> Vinculación de la tesis doctoral con la Unidad II</h3>
+            </div>
+            <div class="p-4 bg-white">
+                <p class="fs-6">La sistematización evidencia que la tesis doctoral de Carolina Vegas se inscribe en las tensiones epistemológicas señaladas: crítica al currículo institucional, práctica comunitaria, y descolonización del saber. La unidad II permite fundamentar un horizonte decolonial y pos-crítico para construir respuestas educativas situadas, reconociendo las comunidades de vida y superando el antropocentrismo del sistema educativo tradicional. Asimismo, el llamado de la profesora Sequera a revertir los males civilizatorios desde el Doctorado en Ciencias de la Educación consolida el compromiso político de la investigación doctoral.</p>
+                <hr class="my-2">
+                <footer class="blockquote-footer mt-2">Reflexión entregada como parte del cierre de unidad, bajo la guía de la Dra. Luisa Sequera.</footer>
+            </div>
+        </div>
+
+        <!-- Nota: Pensadores latinoamericanos y Sexto Sol -->
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <div class="d-flex flex-wrap gap-3 align-items-center">
+                    <div><i class="fab fa-fort-awesome fa-2x accent-gold"></i></div>
+                    <div><small class="text-secondary">Epistemologías territoriales: Andinas, Llaneras, Amazónicas, Afrodescendientes — se diferencian pero no se contradicen. Ramón Grosfoguel: "El Sexto Sol", nueva civilización para evitar colapso planetario.</small></div>
+                </div>
+            </div>
+            <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                <i class="fas fa-feather-alt text-muted me-1"></i> <span class="fst-italic">“El doctorado existe para revertir los males del modelo antropocéntrico y capitalista”</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer ejecutivo -->
+    <footer>
+        <div class="container py-4">
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <i class="fas fa-university me-2"></i> <strong>Universidad Nacional Experimental Simón Rodríguez</strong><br>
+                    Unidad Curricular: Educación, Ciencia y Arte<br>
+                    Doctorado en Ciencias de la Educación · Núcleo de Investigación Decolonial
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-1">Dra. Luisa Sequera – Facilitadora</p>
+                    <p class="mb-0 small">Sistematización de Experiencias · Unidad II: Epistemologías Educativas, Teoría Crítica, Giro Decolonial, Hermenéutica Educativa</p>
+                    <p class="mt-2 small opacity-75"><i class="far fa-copyright"></i> Doctoranda Carolina Vegas – Reflexión crítica y vinculación tesis doctoral · Mayo 2025</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS (opcional para interacciones) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // small dynamic effect: smooth console greeting (solo elegancia ejecutiva)
+        console.log("Sistematización Unidad II | UNESR | Dra. Luisa Sequera — Pensamiento decolonial y comunidades de vida");
+    </script>
+</body>
+</html>
